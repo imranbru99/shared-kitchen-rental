@@ -249,5 +249,7 @@ Staff: check-in and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
